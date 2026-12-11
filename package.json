@@ -23,5 +23,10 @@
   "type": "module",
   "devDependencies": {
     "vitepress": "^1.6.4"
+  },
+  "pnpm": {
+    "allowedBuiltDependencies": [
+      "esbuild"
+    ]
   }
 }
