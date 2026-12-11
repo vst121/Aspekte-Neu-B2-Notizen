@@ -26,6 +26,7 @@ const sidebar = kapitelListe.map((k, index) => ({
 }))
 
 export default defineConfig({
+  base: '/Aspekte-Neu-B2-Notizen/',
   title: 'Aspekte neu B2',
   description: 'Lernrepository & Prüfungstraining',
   themeConfig: {
